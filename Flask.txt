@@ -1,0 +1,23 @@
+from flask import Flask, render_template, request, redirect, url_for, session, flash
+import sqlite3
+from flask import ... — Imports the required tools from Flask:
+
+Flask: To create the web app.
+
+render_template: To display HTML pages.
+
+request: To read data sent by users (e.g., form inputs).
+
+redirect: To send the user to a different page.
+
+url_for: To generate URLs for different parts of the app.
+
+session: To keep the user logged in across pages.
+
+flash: To show messages like "login failed", "transaction success", etc.
+
+.route()
+This is a method that registers a route (URL path) with Flask.
+It connects a URL to a Python function. When someone visits the URL, Flask will run the associated function.
+
+import sqlite3: Python’s built-in library to interact with an SQLite database (bank.db).

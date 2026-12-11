@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+</head>
+<body>
+  <h1>Welcome, {{ user_id }}</h1>
+  <div class="dash-container">
+    <div class="Buttons">
+      <a href="{{ url_for('check_balance') }}">Check Balance</a>
+      <a href="{{ url_for('deposit') }}">Deposit</a>
+      <a href="{{ url_for('withdraw') }}">Withdraw</a>
+      <a href="{{ url_for('transfer') }}">Transfer</a>
+      <a href="{{ url_for('logout') }}">Logout</a>
+    </div>
+  </div>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+
+    .dash-container {
+      display: inline-block;
+      padding: 20px;
+      border: 2px solid rgba(0, 0, 0, 1);
+      border-radius: 20px;
+      margin-top: 50px;
+    }
+
+    .Buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      align-items: center;
+      padding: 10px;
+      width: 250px;
+    }
+
+    .Buttons a {
+      display: block;
+      text-decoration: none;
+      color: white;
+      background-color: black;
+      padding: 10px 0;
+      width: 200px;
+      text-align: center;
+      border: none;
+      border-radius: 5px;
+      box-shadow: 0 0 0 1px #000;
+      transition: background-color 0.3s, box-shadow 0.3s;
+      margin-bottom: 16px;
+    }
+    h1{
+      font-family: sans-serif;
+    }
+    .Buttons a:hover {
+      box-shadow: 0 0 0 3px #000;
+    }
+  </style>
+</body>
+</html>

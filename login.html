@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <title>Login Page</title>
+  <style>
+    h1 {
+      font-family:'Satisfy',cursive
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    .login-container {
+      display: inline-block;
+      padding: 20px;
+      border: 2px solid rgba(0, 0, 0, 1);
+      border-radius: 20px;
+      margin-top: 50px;
+      
+    }
+    .form-group {
+      margin: 10px 0;
+    }
+    input {
+      padding: 10px;
+      width: 200px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Banking Server 🏦</h1>
+
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% for category, message in messages %}
+      <div class="{{ category }}" style="color: red;">{{ message }}</div>
+    {% endfor %}
+  {% endwith %}
+
+  <form class="login-container" method="POST">
+    <div class="form-group">
+      <h2>Login</h2>
+    </div>
+    <div class="form-group">
+      <input type="text" name="user_id" placeholder="User ID" required><br>
+      <input type="password" name="password" placeholder="Password" required><br>
+    </div>
+    <div class="form-group">
+      <input type="submit" value="Login" style="background-color: black; color : white">
+    </div>
+  </form>
+
+</body>
+</html>
